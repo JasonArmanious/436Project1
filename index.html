@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jason Armanious — Product-Focused Personal Profile</title>
+  <meta name="description" content="Interactive personal profile highlighting Apple Product Zone Specialist experience and passion for Project Management and Computer Science." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#home" aria-label="Home">JA</a>
+      <button id="navToggle" class="icon-btn" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation">☰</button>
+      <ul id="navLinks" class="navlinks" role="menubar">
+        <li role="none"><a role="menuitem" href="#about">About</a></li>
+        <li role="none"><a role="menuitem" href="#skills">Skills</a></li>
+        <li role="none"><a role="menuitem" href="#experience">Experience</a></li>
+        <li role="none"><a role="menuitem" href="#projects">Projects</a></li>
+        <li role="none"><a role="menuitem" href="#contact">Contact</a></li>
+      </ul>
+      <button id="themeToggle" class="btn" aria-pressed="false" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="home" class="hero container">
+      <div class="hero__copy">
+        <h1 class="hero__title">Hi, I’m <span class="accent">Jason</span>.</h1>
+  <p class="lead">Apple <strong>Product Zone Specialist</strong> with a passion for building delightful products and pursuing <strong>Project Management</strong> and Computer Science. My interests include artificial intelligence, algorithms, software engineering, and how these intersect with effective project delivery.</p>
+        <div class="hero__cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <figure class="hero__art" aria-hidden="true">
+  <!-- Blurred blob removed -->
+      </figure>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container card">
+      <header class="section__header">
+        <h2>About Me</h2>
+  <p class="muted">Driven by customer empathy, data-informed decisions, crisp execution, and a love for computer science.</p>
+      </header>
+      <article class="grid-2">
+        <p>
+          I currently work at <strong>Apple</strong> as a <strong>Product Zone Specialist</strong>, where I translate complex product features into clear value for customers, manage dynamic floor priorities, and collaborate across teams to optimize the in-store experience. I’m pursuing a career in <strong>Project Management</strong>, blending my love for computer science—especially artificial intelligence, algorithms, and software engineering—with user research and iterative delivery to ship meaningful outcomes.
+        </p>
+        <ul class="ticks">
+          <li>Customer-first mindset & storytelling</li>
+          <li>Roadmapping and prioritization</li>
+          <li>Rapid prototyping & usability feedback loops</li>
+          <li>Execution under ambiguity; cross-functional coordination</li>
+          <li>Exploring artificial intelligence, algorithms, and software engineering</li>
+          <li>Building side projects in web development and automation</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section container card">
+      <header class="section__header">
+        <h2>Skills</h2>
+  <p class="muted">Modern web, computer science, and project management.</p>
+      </header>
+
+      <div class="skills">
+        <div class="skills-row">
+          <span class="skill__label">Project Strategy & Roadmapping</span>
+          <span class="skill__label">Customer Research & UX</span>
+          <span class="skill__label">HTML / CSS</span>
+          <span class="skill__label">JavaScript</span>
+        </div>
+        <div class="skills-row">
+          <span class="skill__label">Project Management</span>
+          <span class="skill__label">Python</span>
+          <span class="skill__label">Database Management</span>
+          <span class="skill__label">Team Leadership</span>
+        </div>
+        <div class="skills-row">
+          <span class="skill__label">Communication</span>
+          <span class="skill__label">Problem Solving</span>
+          <span class="skill__label">Artificial Intelligence</span>
+          <span class="skill__label">Algorithms</span>
+        </div>
+        <div class="skills-row">
+          <span class="skill__label">Collaboration</span>
+          <span class="skill__label">Time Management</span>
+          <span class="skill__label">Software Engineering</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE / EDUCATION -->
+    <section id="experience" class="section container card">
+      <header class="section__header">
+        <h2>Experience & Education</h2>
+      </header>
+
+      <div class="timeline">
+        <article class="timeline__item">
+          <h3>Apple — Product Zone Specialist</h3>
+          <p class="muted">2025 — Present</p>
+          <ul>
+            <li>Guide customers through complex decisions by mapping features to real outcomes.</li>
+            <li>Partner with Ops and Specialists to optimize product availability and merchandising.</li>
+            <li>Mentor peers on objection handling and demo narratives grounded in user needs.</li>
+          </ul>
+        </article>
+
+        <article class="timeline__item">
+          <h3>Sidhom Accounting — Project Manager Intern</h3>
+          <p class="muted">June 2024 – August 2024</p>
+          <ul>
+            <li>Coordinated project timelines and deliverables for accounting teams in a fast-paced firm.</li>
+            <li>Facilitated communication between clients and staff to ensure project requirements were met.</li>
+            <li>Assisted in process improvements and workflow automation for client projects.</li>
+          </ul>
+        </article>
+
+        <article class="timeline__item">
+          <h3>B.S. in Computer Science</h3>
+          <p class="muted">Expected 2025</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container card">
+      <header class="section__header">
+        <h2>Projects</h2>
+      </header>
+
+      <div class="project-grid">
+        <article class="project card-sm">
+          <h3>Sorting Algorithms Performance Analysis</h3>
+          <ul>
+            <li>Engineered six sorting algorithms: Insertion, Selection, Bubble, Merge, Quicksort, Heapsort (C++).</li>
+            <li>Conducted performance analysis across sorted, reverse-sorted, and random datasets (100–50,000 integers).</li>
+            <li>Visualized performance metrics, highlighting CPU runtime and computational efficiency.</li>
+          </ul>
+        </article>
+        <article class="project card-sm">
+          <h3>URL Shortener Web Application</h3>
+          <ul>
+            <li>Developed a full-stack URL shortener with custom identifiers and secure redirection.</li>
+            <li>Designed a dynamic React.js frontend integrated with a Node.js backend using Express.js.</li>
+            <li>Implemented RESTful API and enhanced UX with secure URL redirection.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container card">
+      <header class="section__header">
+        <h2>Contact</h2>
+        <p class="muted">Let’s build something users love.</p>
+      </header>
+
+      <form id="contactForm" novalidate>
+        <div class="form-grid">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" autocomplete="name" required />
+            <small class="error" aria-live="polite"></small>
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" autocomplete="email" required />
+            <small class="error" aria-live="polite"></small>
+          </label>
+          <label class="full">
+            <span>Message</span>
+            <textarea name="message" rows="5" required></textarea>
+            <small class="error" aria-live="polite"></small>
+          </label>
+        </div>
+        <button class="btn primary" type="submit">Send Message</button>
+        <p id="formStatus" class="muted" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <small>© <span id="year"></span> Jason Armanious</small>
+      <a href="#home" class="to-top" aria-label="Back to top">↑ Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
